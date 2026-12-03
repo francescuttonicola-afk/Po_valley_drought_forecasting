@@ -1,10 +1,9 @@
 # Po Valley Drought Forecasting
 Probabilistic 1-month drought forecasting in the Po Valley (Northern Italy) using ERA5-Land climate reanalysis, SPEI-3, and Random Forest.
 
-[![Python](https://shields.io)](https://python.org)
-[![xarray](https://shields.io)](https://xarray.dev)
-[![scikit-learn](https://shields.io)](https://scikit-learn.org)
-[![Data](https://shields.io)](https://copernicus.eu)
+
+**Tech Stack & Data:** `Python 3.12` · `xarray` · `GeoPandas` · `scikit-learn` · `Cartopy` · `ERA5-Land (NetCDF)`
+
 
 
 ## Research Objectives
@@ -72,7 +71,7 @@ To evaluate spatial realism on an extreme event, the model was applied at the en
 
   ---
 
-## 📚 References
-* Montanari, A., Nguyen, H., Rubinetti, S., Ceola, S., Galelli, S., Rubino, A., & Zanchettin, D. (2023). Why the 2022 Po River drought is the worst in the past two centuries. *Science Advances*, 9(32), eadg8304. [https://doi.org](https://doi.org)
-* Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., Albergel, C., Arduini, G., Balsamo, G., ... & Thépaut, J. N. (2021). ERA5-Land: A state-of-the-art global reanalysis dataset for land applications. *Earth System Science Data*, 13(9), 4349–4383. [https://doi.org](https://doi.org)
-* Vicente-Serrano, S. M., Beguería, S., & López-Moreno, J. I. (2010). A multiscalar drought index sensitive to global warming: The Standardized Precipitation Evapotranspiration Index. *Journal of Climate*, 23(7), 1696–1718. [https://doi.org](https://doi.org)
+## References
+* Montanari, A., Nguyen, H., Rubinetti, S., Ceola, S., Galelli, S., Rubino, A., & Zanchettin, D. (2023). Why the 2022 Po River drought is the worst in the past two centuries. Science Advances, 9(32), eadg8304.
+* Muñoz-Sabater, J., Dutra, E., Agustí-Panareda, A., Albergel, C., Arduini, G., Balsamo, G., ... & Thépaut, J. N. (2021). ERA5-Land: A state-of-the-art global reanalysis dataset for land applications. *Earth System Science Data*, 13(9), 4349–4383.
+* Vicente-Serrano, S. M., Beguería, S., & López-Moreno, J. I. (2010). A multiscalar drought index sensitive to global warming: The Standardized Precipitation Evapotranspiration Index. *Journal of Climate*, 23(7), 1696–1718.
